@@ -11,5 +11,5 @@ Presenter | Paper Title
           | Predicate Dispatch: A Unified Theory of Dispatch (07-predicate-dispatching)
           | Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same (08-Equal-rights-for-functional-objects)
           | Organizing Programs Without Classes (09-Organizing-programs-without-classes)
-          | Dynamo: Amazon’s Highly Available Key-value Store (10-amazon-dynamo)
+BJ Kennedy [@arcdrag](https://twitter.com/arcdrag) | Dynamo: Amazon’s Highly Available Key-value Store (10-amazon-dynamo)
           | Out of the Tar Pit (11-out-of-the-tar-pit)

@@ -2,8 +2,8 @@ Great Papers lightning talk sign-up:
 
 Presenter | Paper Title
 --------- | -----------
-          | Fundamental Concepts in Programming Languages (01-fundamental-concepts-in-programming-languages)
-          | Why Functional Programming Matters (02-why-functional-programming-matters)
+ Christopher Carpenter [mordocai](https://github.com/mordocai)| Fundamental Concepts in Programming Languages (01-fundamental-concepts-in-programming-languages)
+ Christopher Carpenter [mordocai](https://github.com/mordocai)| Why Functional Programming Matters (02-why-functional-programming-matters)
           | An Axiomatic Basis for Computer Programming (03-axiomatic-basis-computer-programming)
           | Time, Clocks, and the Ordering of Events in a Distributed System (04-time-clocks)
 Soumya D. Sanyal | On Understanding Types, Data Abstraction, and Polymorphism (05-cardelli85understanding)

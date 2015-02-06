@@ -10,6 +10,6 @@ Soumya D. Sanyal | On Understanding Types, Data Abstraction, and Polymorphism (0
 Soumya D. Sanyal | Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I (06-recursive)
           | Predicate Dispatch: A Unified Theory of Dispatch (07-predicate-dispatching)
           | Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same (08-Equal-rights-for-functional-objects)
-          | Organizing Programs Without Classes (09-Organizing-programs-without-classes)
+Jonathan Hadley [dermusikman](https://github.com/dermusikman) | Organizing Programs Without Classes (09-Organizing-programs-without-classes)
 BJ Kennedy [@arcdrag](https://twitter.com/arcdrag) | Dynamo: Amazon’s Highly Available Key-value Store (10-amazon-dynamo)
           | Out of the Tar Pit (11-out-of-the-tar-pit)

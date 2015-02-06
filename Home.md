@@ -8,7 +8,7 @@ Presenter | Paper Title
           | Time, Clocks, and the Ordering of Events in a Distributed System (04-time-clocks)
 Soumya D. Sanyal | On Understanding Types, Data Abstraction, and Polymorphism (05-cardelli85understanding)
 Soumya D. Sanyal | Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I (06-recursive)
-          | Predicate Dispatch: A Unified Theory of Dispatch (07-predicate-dispatching)
+Chance Russell [github/chancerussell](https://github.com/chancerussell)| Predicate Dispatch: A Unified Theory of Dispatch (07-predicate-dispatching)
           | Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same (08-Equal-rights-for-functional-objects)
 Jonathan Hadley [dermusikman](https://github.com/dermusikman) | Organizing Programs Without Classes (09-Organizing-programs-without-classes)
 BJ Kennedy [@arcdrag](https://twitter.com/arcdrag) | Dynamo: Amazon’s Highly Available Key-value Store (10-amazon-dynamo)

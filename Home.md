@@ -12,4 +12,4 @@ Chance Russell [github/chancerussell](https://github.com/chancerussell)| Predica
           | Equal Rights for Functional Objects or, The More Things Change, The More They Are the Same (08-Equal-rights-for-functional-objects)
 Jonathan Hadley [dermusikman](https://github.com/dermusikman) | Organizing Programs Without Classes (09-Organizing-programs-without-classes)
 BJ Kennedy [@arcdrag](https://twitter.com/arcdrag) | Dynamo: Amazon’s Highly Available Key-value Store (10-amazon-dynamo)
-          | Out of the Tar Pit (11-out-of-the-tar-pit)
+[Mario Aquino](https://github.com/marioaquino) / [@marioaquino](https://twitter.com/marioaquino) | Out of the Tar Pit (11-out-of-the-tar-pit)
